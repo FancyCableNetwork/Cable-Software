@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fancy Vision Network</title>
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fancy Vision">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css?v=2026-12-04-i">
+</head>
+<body>
+<div id="gate" class="gatebg">
+  <button id="cnt2" style="position:absolute;top:12px;left:12px;z-index:2;font-weight:700"><span aria-hidden="true">&#128222;</span> Contact</button>
+  <button id="hlp2" style="position:absolute;top:12px;right:12px;z-index:2;font-weight:700">Help</button>
+  <div class="gcard">
+    <img id="lgg" class="logo glogo" src="logo.png" width="112" height="112" alt="Fancy Vision Network logo"><div class="gbrand">Fancy Vision Network</div><div class="gsub">Customer &amp; Payment Manager</div>
+    <div id="greet" class="greet" role="status"><span id="greetTx"></span></div>
+    <div id="gt" class="gtitle">Loading</div>
+    <div id="gm" class="m"></div>
+    <div id="gf"></div>
+    <div id="ge" style="color:var(--er);font-size:13px;margin-top:6px"></div>
+    <div style="margin-top:12px;text-align:center"><button id="lg2" style="padding:4px 10px;font-size:12px">മലയാളം</button></div>
+  </div>
+</div>
+<div class="w" id="app" style="display:none">
+  <div class="hdr">
+    <div style="display:flex;align-items:center;gap:10px"><img id="lgh" class="logo" width="56" height="56" alt="Fancy Vision Network logo" style="flex:none"><h1><span id="biz">Fancy Vision</span><span id="mon" style="display:none"></span></h1></div>
+    <div style="text-align:right"><div id="clk" class="m"></div><button id="bn" style="padding:4px 10px;font-size:12px;margin-top:4px">&#128276;<span id="bnc" style="margin-left:4px;font-weight:700"></span></button> <button id="lg" style="padding:4px 10px;font-size:12px;margin-top:4px">മലയാളം</button> <button id="bg" style="padding:4px 10px;font-size:12px;margin-top:4px">A+</button> <button id="cnt" style="padding:4px 10px;font-size:12px;margin-top:4px;font-weight:700"><span aria-hidden="true">&#128222;</span> Contact</button> <button id="hlp" style="padding:4px 10px;font-size:12px;margin-top:4px;font-weight:700">Help</button> <button id="th" style="padding:4px 10px;font-size:12px;margin-top:4px">Dark mode</button> <button id="lo" style="padding:4px 10px;font-size:12px;margin-top:4px">Log out</button></div>
+  </div>
+  <div class="tabs" id="mtabs"><button id="mt1" class="on" style="font-weight:600">Dashboard</button><button id="mt2" style="font-weight:600">Customer Search</button><button id="mt3" style="font-weight:600">Add Customer</button><button id="mt7" style="font-weight:600">Collection</button><button id="mt4" style="font-weight:600">Reports &amp; Export</button><button id="mt5" style="font-weight:600">Messages</button><button id="mt6" style="font-weight:600">Settings</button></div>
+  <div class="tabs" id="ptabs"></div>
+  <div id="pgD">
+  <div id="bkn" class="c" style="display:none;border-color:var(--wn)"></div>
+  <div class="m" style="margin-bottom:6px">Dashboard · <span id="dsc">All providers</span></div>
+  <div class="sum">
+    <div class="s"><b id="t1">0</b><span>Active customers</span><button type="button" class="dlb" id="dl_t1" title="Download active customers (CSV)" aria-label="Download active customers (CSV)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg></button></div>
+    <div class="s"><b id="t2">0</b><span>Expiring soon</span><button type="button" class="dlb" id="dl_t2" title="Download expiring soon (CSV)" aria-label="Download expiring soon (CSV)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg></button></div>
+    <div class="s"><b id="t3">0</b><span>Expired</span><button type="button" class="dlb" id="dl_t3" title="Download expired (CSV)" aria-label="Download expired (CSV)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg></button></div>
+    <div class="s"><b id="t4">0</b><span>Yet to pay</span><button type="button" class="dlb" id="dl_t4" title="Download yet to pay (CSV)" aria-label="Download yet to pay (CSV)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg></button></div>
+    <div class="s"><b id="t7">0</b><span>Paused</span><button type="button" class="dlb" id="dl_t7" title="Download paused (CSV)" aria-label="Download paused (CSV)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg></button></div>
+    <div class="s"><b id="t8">0</b><span>Disconnected</span><button type="button" class="dlb" id="dl_t8" title="Download disconnected (CSV)" aria-label="Download disconnected (CSV)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg></button></div>
+  </div>
+  <div class="tabs" id="tools2"><button id="bpk">Packages</button><button id="bst">Staff</button><button id="bac">Activity</button><button id="bbin">Bin</button><span hidden id="brp"></span><span hidden id="bmsg"></span><span hidden id="bgs"></span></div>
+  </div>
+  <div id="pgA" style="display:none">
+  <div class="m" style="margin-bottom:8px">Add a new customer</div>
+  <div class="bar"><button id="imp">Import in bulk</button><button class="p" id="add" style="display:none">+</button></div>
+  <div id="am" class="m"></div>
+  <div id="aform"></div>
+  </div>
+  <div id="pgR" style="display:none">
+  <div class="card2"><div class="h2">Reports</div><div id="pgRbody"></div></div>
+  <div class="card2"><div class="h2">Export</div><div class="m">Download all customers as a CSV file that opens in Excel. Keep a copy somewhere safe.</div><div class="a"><button class="p" id="bx">Export customers (backup)</button></div></div>
+  </div>
+  <div id="pgM" style="display:none"><div class="card2"><div class="h2">Send message (WhatsApp)</div><div id="pgMbody"></div></div></div>
+  <div id="pgG" style="display:none"><div class="card2"><div class="h2">Site settings</div><div id="pgGbody"></div></div></div>
+  <div id="pgC" style="display:none">
+  <div class="card2"><div class="h2">Collection report</div>
+  <div class="sum" style="grid-template-columns:repeat(2,1fr);margin-bottom:10px"><div class="s"><b id="t5">0</b><span>Paid</span></div><div class="s"><b id="t6">0</b><span>Collected</span></div></div>
+  <div class="m">The two cards show this month. Choose a month below to see who paid in it.</div>
+  <label>Month</label><input id="c_m" type="month">
+  <div id="c_t" class="n" style="margin:10px 0 4px"></div><div id="c_p"></div>
+  <div class="a"><button id="c_x">Download this list (CSV)</button></div></div>
+  <div id="c_l"></div>
+  </div>
+  <div id="pgS" style="display:none">
+  <div class="bar"><input id="q" placeholder="Search by name, phone, MAC ID or date" autocomplete="off"><button id="q_scan">Scan</button></div>
+  <div class="tabs" id="tools"><select id="af" style="width:auto"><option value="">All areas</option></select><select id="wf" style="width:auto"><option value="">All weeks</option><option value="1">Week 1 (1-7)</option><option value="2">Week 2 (8-14)</option><option value="3">Week 3 (15-21)</option><option value="4">Week 4 (22-end)</option></select><select id="sf" style="width:auto"><option value="">Name A to Z</option><option value="new">Latest added</option><option value="old">Oldest added</option></select><button id="bsel">Select</button></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="bbar" class="c" style="display:none"></div>
+  <div id="list"></div>
+  </div>
+  <div id="st"></div>
+</div>
+
+<dialog id="dlg">
+  <div id="dt" style="font-weight:600;font-size:16px">Customer</div>
+  <div id="cform">
+  <label>Name</label><input id="f_name">
+  <div class="g"><div><label>Phone</label><input id="f_phone" inputmode="tel"></div><div><label>Box / Connection no.</label><input id="f_box"></div></div>
+  <label>MAC ID</label><div style="display:flex;gap:6px"><input id="f_mac" autocapitalize="characters" placeholder="e.g. AA:BB:CC:DD:EE:FF"><button type="button" id="f_scan">Scan</button></div><input id="f_file" type="file" accept="image/*" capture="environment" style="display:none">
+  <label>Provider</label><select id="f_prov"></select>
+  <div class="g"><div><label>Area / Route</label><input id="f_area" list="arl"><datalist id="arl"></datalist></div><div><label>Package</label><select id="f_pkg"></select></div></div>
+  <label>Address</label><input id="f_addr">
+  <div class="g"><div><label>Monthly amount</label><input id="f_amt" type="number" inputmode="decimal" min="0"></div><div><label>Due day of month</label><input id="f_day" type="number" min="1" max="31" value="5"></div></div>
+  <label>Due week of the month</label><div class="a" id="f_wk" style="margin:0 0 4px"><button type="button" data-w="1">1st week</button><button type="button" data-w="2">2nd week</button><button type="button" data-w="3">3rd week</button><button type="button" data-w="4">4th week</button></div><div class="m">1st week = days 1 to 7, 2nd = 8 to 14, 3rd = 15 to 21, 4th = 22 to month end.</div>
+  <label>Connection start date</label><input id="f_start" type="date">
+  <label>Expiry date (auto: moves to the current year, editable)</label><input id="f_exp" type="date">
+  <label>Plan / Notes</label><input id="f_note">
+  <div id="de" style="color:var(--wn);font-size:13px;margin-top:8px"></div>
+  <div class="a" style="justify-content:flex-end;margin-top:14px"><button id="cx">Cancel</button><button class="p" id="sv">Save</button></div>
+  </div>
+</dialog>
+
+<dialog id="qdlg"><div id="qt" style="font-weight:600;font-size:16px"></div><div style="text-align:center;margin:12px 0"><div id="qb" style="background:#fff;padding:12px;border-radius:8px;display:inline-block;word-break:break-all"></div></div><div id="qm" class="m"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="qcx">Close</button><button class="p" id="qok">Mark as paid</button></div></dialog>
+<dialog id="gdlg"><div style="font-weight:600;font-size:16px">Site settings</div><label>Design (tap one to change the look)</label><div id="g_th" class="a" style="margin:0 0 6px"></div><label>Business name (shown at the top and on receipts)</label><input id="g_biz"><label>UPI ID for QR payments (like name@bank)</label><input id="g_upi" autocapitalize="off"><label>Payee name shown in the payment app</label><input id="g_pay"><label>Highlight customers expiring within (days)</label><input id="g_soon" type="number" min="1" max="365"><label>Receipt footer message</label><input id="g_foot" placeholder="e.g. Thank you for your payment"><label>Change admin password (optional)</label><input id="g_cp" type="password" placeholder="Current password" autocomplete="current-password"><input id="g_np" type="password" placeholder="New password (at least 6 characters)" style="margin-top:6px" autocomplete="new-password"><label style="display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13px"><input type="checkbox" id="g_ab" style="width:auto">Download a backup automatically once a day (when the admin opens the site)</label>
+<div id="g_e" style="color:var(--er);font-size:13px"></div><div id="g_ok" style="color:var(--ok);font-size:13px"></div><div id="verS" class="m" style="text-align:center;font-size:12px;margin-top:10px"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="gcx">Cancel</button><button class="p" id="gsv">Save</button></div></dialog>
+<dialog id="adlg"><div style="font-weight:600;font-size:16px">Activity log</div><div id="acl" style="max-height:55vh;overflow:auto"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="acx">Close</button></div></dialog>
+<dialog id="bdlg"><div style="font-weight:600;font-size:16px">Recycle bin</div><p class="m">Deleted customers are kept here until you delete them forever.</p><div id="bl" style="max-height:55vh;overflow:auto"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="bda" style="color:var(--er)">Delete all forever</button><button id="bcx">Close</button></div></dialog>
+<dialog id="mdlg"><div style="font-weight:600;font-size:16px">Send message (WhatsApp)</div><label>Message type</label><select id="m_k"><option>Outage</option><option>Onam</option><option>Vishu</option><option>Eid</option><option>Christmas</option><option>Diwali</option><option>New Year</option></select><label>Area</label><select id="m_a"></select><div id="m_trow"><label>Expected restore time (optional)</label><input id="m_t" placeholder="e.g. 6 pm today"></div><label>Message (you can edit it)</label><textarea id="m_x" rows="4" style="width:100%;font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:9px 10px"></textarea><div class="a"><button id="m_nx" class="p">Open next customer</button><button id="m_cp">Copy message</button><button id="m_vc">Download contacts (.vcf)</button></div>
+<div id="m_msg" class="m" style="margin:6px 0"></div>
+<details style="margin:6px 0"><summary class="m" style="cursor:pointer">How to send to everyone at once</summary><ol class="m" style="padding-left:18px;margin:6px 0"><li>Tap <b>Download contacts</b> and open the file on your phone, then choose to add all contacts.</li><li>Open WhatsApp (or WhatsApp Business), tap the menu, choose <b>New broadcast</b> and pick those contacts. A list holds up to 256 people.</li><li>Tap <b>Copy message</b> here, paste it into the broadcast and send. Customers get it as a normal chat, but only if they have saved your number.</li></ol></details>
+<div id="m_n" class="m" style="margin:6px 0"></div><div id="ml" style="max-height:32vh;overflow:auto"></div><div class="a" style="justify-content:flex-end;margin-top:10px"><button id="mcx">Close</button></div></dialog>
+<dialog id="ydlg"><div style="font-weight:600;font-size:16px">Today’s summary</div><div id="yl" style="margin-top:8px"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="ynl">See who is expiring</button><button class="p" id="ycx">OK</button></div></dialog>
+<dialog id="lsd"><div style="font-weight:600;font-size:16px">Scan barcode</div><div style="position:relative;margin-top:8px;overflow:hidden;border-radius:8px"><video id="lv" playsinline muted autoplay style="width:100%;display:block;background:#000"></video><div id="lguide" style="position:absolute;left:4%;width:92%;top:36%;height:28%;border:2px dashed #fff;border-radius:8px;pointer-events:none;box-shadow:0 0 0 9999px rgba(0,0,0,.28)"></div></div><div class="m" style="margin-top:4px">Asianet: put the line that starts with NSC inside the box and hold steady. The number is added automatically. If it is not, tap Read printed number.</div><div id="lm" class="m" style="margin-top:6px"></div><div id="lch" class="a"></div><div class="a" style="justify-content:flex-end;margin-top:10px"><button id="locr">Read printed number</button><button id="lphoto" style="display:none">Take a photo instead</button><button id="lcx">Cancel</button></div></dialog>
+<dialog id="cldg"><div id="clt" style="font-weight:600;font-size:16px"></div><div id="clm" class="m" style="margin:4px 0 8px"></div><div id="cll" style="max-height:60vh;overflow:auto"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="clx">Close</button></div></dialog>
+<dialog id="ndlg"><div style="font-weight:600;font-size:16px">Notifications</div><div id="nl" style="max-height:62vh;overflow:auto"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="nsh">Share list on WhatsApp</button><button id="ncx">Close</button></div></dialog>
+<dialog id="ctdlg">
+  <div style="font-weight:600;font-size:16px">Contact us</div>
+  <p class="m">Need help? Tap the phone number to call, or the email address to write to us.</p>
+  <a class="ctrow" id="ct_ph" href="tel:+918891678374"><span class="cti" aria-hidden="true">&#128222;</span><span class="ctx"><span class="ctl">Call us</span><b>8891678374</b></span></a>
+  <a class="ctrow" id="ct_em" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=antonykj8891%40gmail.com" target="_blank" rel="noopener"><span class="cti" aria-hidden="true">&#9993;</span><span class="ctx"><span class="ctl">Email us</span><b>antonykj8891@gmail.com</b></span></a>
+  <div class="m" style="margin-top:6px"><a href="mailto:antonykj8891@gmail.com" style="color:var(--ac)">Use my default mail app instead</a></div>
+  <div class="a" style="justify-content:flex-end;margin-top:12px"><button class="p" id="ctcx">Close</button></div>
+</dialog>
+<dialog id="hdlg"><div id="htitle" style="font-weight:600;font-size:16px">Help: how to use this site</div><div id="hbody" style="max-height:68vh;overflow:auto">
+<details open><summary>Getting started</summary><ul><li>Log in with the shared username or email and password. Tap <b>Forgot password?</b> if you cannot remember it.</li><li>Top right buttons: <b>Help</b>, the bell (customers expiring soon), <b>മലയാളം</b> (language), <b>A+</b> (bigger text), <b>Dark mode</b> and <b>Log out</b>.</li><li>The tabs under the header are: Dashboard, Customer Search, Add Customer, Collection, Reports &amp; Export, Messages and Settings. Swipe the tab bar sideways to see them all.</li><li>The provider buttons (All, Kerala Vision, Asianet) decide whose customers the numbers and lists show. <b>No provider</b> appears when some customers have none.</li></ul></details>
+<details><summary>Dashboard</summary><ul><li>The highlighted box at the top asks for a backup. Tap <b>Download today’s backup</b> to save everyone in a file right away.</li><li>The cards show Active customers, Expiring soon, Expired, Yet to pay, Paused and Disconnected. <b>Tap a card</b> to see exactly which customers are in it, then tap a customer to open them.</li><li><b>Packages</b>: add plans with a monthly price. <b>Activity</b>: who changed what and when. <b>Bin</b>: deleted customers, where you can restore them or delete everything forever. <b>Staff</b>: logins with limited access.</li></ul></details>
+<details><summary>Customer Search</summary><ul><li>Type a <b>name, phone number, MAC ID or date</b> (like 3/6/2024, jun 2024, today). The box clears when you leave the tab. Tap <b>Scan</b> to find a customer by scanning their box.</li><li>Filters: area, due week (1 to 4), sort (name, latest added, oldest added) and the chips All, Due, Overdue, Paid, Expiring, Expired.</li><li>Each customer has buttons: <b>Mark paid</b> (or Undo paid), <b>Receipt</b>, <b>Pay QR</b>, <b>Renew</b> (when expiring, tap twice), <b>Complaint</b>, <b>Pause</b>, <b>Disconnect</b>, <b>Edit</b> and <b>Delete</b> (tap twice).</li><li>The list shows 100 customers at a time. Tap <b>Show more</b> for the rest.</li></ul></details>
+<details><summary>Select many customers at once</summary><ul><li>Tap <b>Select</b>, tick customers or tap <b>Select all shown</b> (it uses your current filters). Then choose Mark paid, Renew, Set area, Set provider or <b>Delete selected</b> (tap twice).</li><li>Deleted customers go to the Bin on the Dashboard.</li></ul></details>
+<details><summary>Add Customer</summary><ul><li>Fill in the form and tap <b>Save</b>. The form clears for the next customer.</li><li><b>Due day</b>: type the day or tap 1st to 4th week (1 to 7, 8 to 14, 15 to 21, 22 to month end).</li><li><b>Connection start date</b>: the expiry date fills in by itself and moves to the current year. You can change it.</li><li><b>Import in bulk</b>: tap Download Excel template, fill it, then choose the file and tap Import. Customers already saved with the same name and phone are skipped.</li></ul></details>
+<details><summary>Scanning the MAC ID</summary><ul><li>Tap <b>Scan</b> beside MAC ID and point the camera at the box label.</li><li><b>Kerala Vision</b>: it reads only the barcode next to NUID. <b>Asianet</b>: it reads the NSC barcode and converts it (only the number after NSC N is used, the last digit is removed, and the SN number is ignored).</li><li>If the Asianet barcode will not scan, put the line starting NSC inside the dashed box and tap <b>Read printed number</b>. Check the result against the label, then tap Use this.</li></ul></details>
+<details><summary>Collection</summary><ul><li>Shows how many customers paid and how much was collected this month. Pick any month to see the list of who paid, with dates. Tap <b>Download this list</b> for a CSV file.</li></ul></details>
+<details><summary>Reports and Export</summary><ul><li><b>Monthly report</b>: paid and pending amounts for any month, by provider, and a chart for the year.</li><li><b>Export customers (backup)</b> saves everyone in a file that opens in Excel. Do this every few days. You can bring it back with Import in bulk.</li></ul></details>
+<details><summary>Messages (WhatsApp)</summary><ul><li>Choose <b>Outage</b> or a festival greeting, choose the area, and edit the message if you like.</li><li><b>Open next customer</b> opens WhatsApp for the next customer on the list. Send it, come back and tap again.</li><li>To send to many people at once: tap <b>Download contacts</b>, add them to your phone, create a <b>New broadcast</b> in WhatsApp, then tap <b>Copy message</b> and paste it. Customers only receive broadcasts if they have saved your number.</li></ul></details>
+<details><summary>Payments, receipts and QR</summary><ul><li><b>Pay QR</b> shows a UPI code for the customer's amount. After you see the payment in your UPI app, tap <b>Mark as paid</b>. Then <b>Receipt</b> lets you print or save a receipt.</li><li>Set your UPI ID in Settings first.</li></ul></details>
+<details><summary>Expiry, bell and notifications</summary><ul><li>The red number on the bell is how many customers expire soon. Tap it to see names, expiry dates and due week. <b>Share list on WhatsApp</b> sends the list to anyone.</li><li>When you log in, a summary shows what needs attention today.</li></ul></details>
+<details><summary>Settings</summary><ul><li>Turn <b>automatic backup</b> on or off. When it is on, a backup file downloads by itself once a day when the admin opens the site.</li><li>Choose a <b>design</b>, set your business name, UPI ID, how many days before expiry to warn, the receipt message and your password.</li></ul></details>
+<details><summary>If something goes wrong</summary><ul><li>Refresh the page. If it says files do not match, upload all the website files again and refresh.</li><li>Always keep a recent backup from Reports &amp; Export.</li></ul></details>
+</div>
+<div id="hbody_ml" style="display:none;max-height:68vh;overflow:auto">
+<details open><summary>തുടങ്ങാൻ</summary><ul><li>പങ്കിട്ട ഉപയോക്തൃനാമം അല്ലെങ്കിൽ ഇമെയിലും പാസ്‌വേഡും ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക. പാസ്‌വേഡ് ഓർമ്മയില്ലെങ്കിൽ <b>പാസ്‌വേഡ് മറന്നോ?</b> അമർത്തുക.</li><li>മുകളിൽ വലതുവശത്തെ ബട്ടണുകൾ: <b>സഹായം</b>, മണി (ഉടൻ കാലാവധി തീരുന്ന ഉപഭോക്താക്കൾ), <b>മലയാളം / English</b> (ഭാഷ), <b>A+</b> (വലിയ അക്ഷരം), <b>ഡാർക്ക് മോഡ്</b>, <b>ലോഗ് ഔട്ട്</b>.</li><li>ഹെഡറിന് താഴെയുള്ള ടാബുകൾ: ഡാഷ്ബോർഡ്, ഉപഭോക്തൃ തിരയൽ, ഉപഭോക്താവിനെ ചേർക്കുക, പിരിവ്, റിപ്പോർട്ടും എക്സ്പോർട്ടും, സന്ദേശങ്ങൾ, ക്രമീകരണങ്ങൾ. എല്ലാം കാണാൻ ടാബ് ബാർ വശത്തേക്ക് നീക്കുക.</li><li>പ്രൊവൈഡർ ബട്ടണുകൾ (എല്ലാം, Kerala Vision, Asianet) ഏത് ഉപഭോക്താക്കളുടെ എണ്ണവും പട്ടികയും കാണിക്കണമെന്ന് തീരുമാനിക്കുന്നു. ചിലർക്ക് പ്രൊവൈഡർ ഇല്ലെങ്കിൽ <b>പ്രൊവൈഡർ ഇല്ല</b> എന്ന ടാബ് വരും.</li></ul></details>
+<details><summary>ഡാഷ്ബോർഡ്</summary><ul><li>ഡാഷ്ബോർഡിന് മുകളിലെ ബോക്സിൽ <b>ഇന്നത്തെ ബാക്കപ്പ് ഡൗൺലോഡ് ചെയ്യുക</b> എന്ന ബട്ടൺ ഉണ്ട്. അത് അമർത്തിയാൽ എല്ലാ ഉപഭോക്താക്കളെയും ഉടൻ ഒരു ഫയലായി സേവ് ചെയ്യാം.</li><li>കാർഡുകൾ: സജീവ ഉപഭോക്താക്കൾ, ഉടൻ കാലാവധി തീരുന്നവ, കാലാവധി കഴിഞ്ഞവ, അടയ്ക്കാനുള്ളവർ, താൽക്കാലികമായി നിർത്തിയവ, വിച്ഛേദിച്ചവ. <b>ഒരു കാർഡ് തൊട്ടാൽ</b> ആ പട്ടികയിൽ ആരൊക്കെയുണ്ടെന്ന് കാണാം; ഒരാളെ തൊട്ടാൽ അയാളെ തുറക്കും.</li><li><b>പാക്കേജുകൾ</b>: പ്രതിമാസ വിലയുള്ള പ്ലാനുകൾ ചേർക്കാം. <b>പ്രവർത്തനങ്ങൾ</b>: ആര് എന്ത് മാറ്റി എന്ന് കാണാം. <b>ബിൻ</b>: ഡിലീറ്റ് ചെയ്തവരെ തിരികെയെടുക്കാം, അല്ലെങ്കിൽ എല്ലാം ശാശ്വതമായി ഒഴിവാക്കാം. <b>സ്റ്റാഫ്</b>: പരിമിതമായ അനുമതിയുള്ള ലോഗിനുകൾ.</li></ul></details>
+<details><summary>ഉപഭോക്തൃ തിരയൽ</summary><ul><li><b>പേര്, ഫോൺ നമ്പർ, MAC ID അല്ലെങ്കിൽ തീയതി</b> (3/6/2024, jun 2024, today പോലെ) ടൈപ്പ് ചെയ്യുക. ടാബ് വിട്ടാൽ തിരയൽ ബോക്സ് ക്ലിയർ ആകും. <b>സ്കാൻ</b> അമർത്തി ബോക്സ് സ്കാൻ ചെയ്തും ഉപഭോക്താവിനെ കണ്ടെത്താം.</li><li>ഫിൽട്ടറുകൾ: പ്രദേശം, അടയ്ക്കേണ്ട ആഴ്ച (1 മുതൽ 4 വരെ), ക്രമം (പേര്, പുതിയതായി ചേർത്തവർ, പഴയവർ), കൂടാതെ എല്ലാം, അടയ്ക്കാനുള്ളത്, കുടിശ്ശിക, അടച്ചു, കാലാവധി തീരുന്നവ, കാലാവധി കഴിഞ്ഞവ എന്നീ ചിപ്പുകൾ.</li><li>ഓരോ ഉപഭോക്താവിനും ബട്ടണുകൾ: <b>അടച്ചതായി രേഖപ്പെടുത്തുക</b> (അല്ലെങ്കിൽ അടച്ചത് തിരുത്തുക), <b>രസീത്</b>, <b>QR പേയ്മെന്റ്</b>, <b>പുതുക്കുക</b> (കാലാവധി അടുക്കുമ്പോൾ, രണ്ടു തവണ അമർത്തണം), <b>പരാതി</b>, <b>താൽക്കാലികമായി നിർത്തുക</b>, <b>വിച്ഛേദിക്കുക</b>, <b>എഡിറ്റ്</b>, <b>ഡിലീറ്റ്</b> (രണ്ടു തവണ അമർത്തണം).</li><li>ഒരു സമയം 100 ഉപഭോക്താക്കളെ കാണിക്കും. ബാക്കിയുള്ളവർക്ക് <b>കൂടുതൽ കാണിക്കുക</b> അമർത്തുക.</li></ul></details>
+<details><summary>ഒരുപാട് ഉപഭോക്താക്കളെ ഒരുമിച്ച് തിരഞ്ഞെടുക്കാൻ</summary><ul><li><b>തിരഞ്ഞെടുക്കുക</b> അമർത്തി ആളുകളെ ടിക്ക് ചെയ്യുക, അല്ലെങ്കിൽ <b>കാണുന്നവയെല്ലാം തിരഞ്ഞെടുക്കുക</b> അമർത്തുക (നിങ്ങൾ വച്ച ഫിൽട്ടറുകൾക്ക് അനുസരിച്ചാണ് ഇത്). പിന്നെ അടച്ചതായി രേഖപ്പെടുത്തുക, പുതുക്കുക, പ്രദേശം നൽകുക, പ്രൊവൈഡർ നൽകുക, അല്ലെങ്കിൽ <b>തിരഞ്ഞെടുത്തവ ഡിലീറ്റ് ചെയ്യുക</b> (രണ്ടു തവണ അമർത്തുക).</li><li>ഡിലീറ്റ് ചെയ്തവർ ഡാഷ്ബോർഡിലെ ബിന്നിലേക്ക് പോകും.</li></ul></details>
+<details><summary>ഉപഭോക്താവിനെ ചേർക്കുക</summary><ul><li>ഫോം പൂരിപ്പിച്ച് <b>സേവ്</b> അമർത്തുക. അടുത്ത ആൾക്കായി ഫോം ക്ലിയർ ആകും.</li><li><b>അടയ്ക്കേണ്ട ദിവസം</b>: ദിവസം ടൈപ്പ് ചെയ്യുക, അല്ലെങ്കിൽ 1 മുതൽ 4 വരെയുള്ള ആഴ്ച ബട്ടൺ അമർത്തുക (1 മുതൽ 7, 8 മുതൽ 14, 15 മുതൽ 21, 22 മുതൽ മാസാവസാനം വരെ).</li><li><b>കണക്ഷൻ ആരംഭിച്ച തീയതി</b> നൽകിയാൽ കാലാവധി തീയതി സ്വയം വരും, അത് ഈ വർഷത്തേക്ക് മാറും. ആവശ്യമെങ്കിൽ മാറ്റാം.</li><li><b>ഒരുമിച്ച് ഇമ്പോർട്ട് ചെയ്യുക</b>: എക്സൽ ടെംപ്ലേറ്റ് ഡൗൺലോഡ് ചെയ്ത് പൂരിപ്പിക്കുക, ഫയൽ തിരഞ്ഞെടുത്ത് ഇമ്പോർട്ട് അമർത്തുക. അതേ പേരും ഫോൺ നമ്പറും ഉള്ളവരെ വീണ്ടും ചേർക്കില്ല.</li></ul></details>
+<details><summary>MAC ID സ്കാൻ ചെയ്യൽ</summary><ul><li>MAC ID യുടെ അടുത്തുള്ള <b>സ്കാൻ</b> അമർത്തി ക്യാമറ ബോക്സിലെ ലേബലിലേക്ക് പിടിക്കുക.</li><li><b>Kerala Vision</b>: NUID ന് അടുത്തുള്ള ബാർകോഡ് മാത്രം വായിക്കും. <b>Asianet</b>: NSC ബാർകോഡ് വായിച്ച് മാറ്റിയെടുക്കും (NSC N ന് ശേഷമുള്ള നമ്പർ മാത്രം എടുക്കും, അവസാന അക്കം ഒഴിവാക്കും, SN നമ്പർ ഒഴിവാക്കും).</li><li>Asianet ബാർകോഡ് സ്കാൻ ആകുന്നില്ലെങ്കിൽ, NSC എന്ന് തുടങ്ങുന്ന വരി ഡാഷ് ചെയ്ത ബോക്സിനുള്ളിൽ വയ്ക്കുക, എന്നിട്ട് <b>അച്ചടിച്ച നമ്പർ വായിക്കുക</b> അമർത്തുക. ലേബലുമായി ഒത്തുനോക്കിയ ശേഷം <b>ഇത് ഉപയോഗിക്കുക</b> അമർത്തുക.</li></ul></details>
+<details><summary>പിരിവ്</summary><ul><li>ഈ മാസം എത്ര പേർ അടച്ചു, എത്ര രൂപ പിരിച്ചു എന്ന് കാണിക്കും. ഏതെങ്കിലും മാസം തിരഞ്ഞെടുത്താൽ അന്ന് ആരൊക്കെ അടച്ചു എന്ന് തീയതി സഹിതം കാണാം. CSV ഫയലിന് <b>ഈ പട്ടിക ഡൗൺലോഡ് ചെയ്യുക</b> അമർത്തുക.</li></ul></details>
+<details><summary>റിപ്പോർട്ടും എക്സ്പോർട്ടും</summary><ul><li><b>പ്രതിമാസ റിപ്പോർട്ട്</b>: ഏത് മാസത്തെയും അടച്ചതും ബാക്കിയുമായ തുക പ്രൊവൈഡർ അടിസ്ഥാനത്തിൽ കാണാം, കൂടാതെ വർഷത്തെ ചാർട്ടും.</li><li><b>ഉപഭോക്താക്കളെ എക്സ്പോർട്ട് ചെയ്യുക (ബാക്കപ്പ്)</b> എല്ലാവരെയും എക്സലിൽ തുറക്കാവുന്ന ഫയലായി സൂക്ഷിക്കും. ഇത് ഏതാനും ദിവസം കൂടുമ്പോൾ ചെയ്യുക. ഒരുമിച്ച് ഇമ്പോർട്ട് ചെയ്യുക വഴി തിരികെ കൊണ്ടുവരാം.</li></ul></details>
+<details><summary>സന്ദേശങ്ങൾ (WhatsApp)</summary><ul><li><b>സിഗ്നൽ തടസ്സം</b> അല്ലെങ്കിൽ ഉത്സവ ആശംസ തിരഞ്ഞെടുക്കുക, പ്രദേശം തിരഞ്ഞെടുക്കുക, വേണമെങ്കിൽ സന്ദേശം എഡിറ്റ് ചെയ്യുക.</li><li><b>അടുത്ത ഉപഭോക്താവിനെ തുറക്കുക</b> അടുത്ത ആൾക്കായി WhatsApp തുറക്കും. അയച്ച ശേഷം തിരികെ വന്ന് വീണ്ടും അമർത്തുക.</li><li>ഒരുപാട് പേർക്ക് ഒരുമിച്ച് അയക്കാൻ: <b>കോൺടാക്റ്റുകൾ ഡൗൺലോഡ് ചെയ്യുക</b> അമർത്തി ഫോണിൽ ചേർക്കുക, WhatsApp ൽ <b>New broadcast</b> ഉണ്ടാക്കുക, പിന്നെ <b>സന്ദേശം കോപ്പി ചെയ്യുക</b> അമർത്തി പേസ്റ്റ് ചെയ്യുക. നിങ്ങളുടെ നമ്പർ സേവ് ചെയ്തിട്ടുള്ളവർക്ക് മാത്രമേ ബ്രോഡ്കാസ്റ്റ് കിട്ടൂ.</li></ul></details>
+<details><summary>പേയ്മെന്റ്, രസീത്, QR</summary><ul><li><b>QR പേയ്മെന്റ്</b> ഉപഭോക്താവിന്റെ തുകയ്ക്കുള്ള UPI കോഡ് കാണിക്കും. പണം നിങ്ങളുടെ UPI ആപ്പിൽ വന്നത് കണ്ട ശേഷം <b>അടച്ചതായി രേഖപ്പെടുത്തുക</b> അമർത്തുക. പിന്നെ <b>രസീത്</b> വഴി പ്രിന്റ് ചെയ്യുകയോ സേവ് ചെയ്യുകയോ ചെയ്യാം.</li><li>ആദ്യം ക്രമീകരണങ്ങളിൽ നിങ്ങളുടെ UPI ID നൽകുക.</li></ul></details>
+<details><summary>കാലാവധി, മണി, അറിയിപ്പുകൾ</summary><ul><li>മണിയിലെ ചുവന്ന സംഖ്യ ഉടൻ കാലാവധി തീരുന്ന ഉപഭോക്താക്കളുടെ എണ്ണമാണ്. അത് അമർത്തിയാൽ പേര്, കാലാവധി തീയതി, അടയ്ക്കേണ്ട ആഴ്ച എന്നിവ കാണാം. <b>പട്ടിക WhatsApp ൽ പങ്കിടുക</b> അത് ആർക്കും അയയ്ക്കും.</li><li>ലോഗിൻ ചെയ്യുമ്പോൾ ഇന്ന് ശ്രദ്ധിക്കേണ്ടവയുടെ ഒരു സംഗ്രഹം കാണിക്കും.</li></ul></details>
+<details><summary>ക്രമീകരണങ്ങൾ</summary><ul><li><b>സ്വയം ബാക്കപ്പ്</b> ഓണോ ഓഫോ ആക്കാം. ഓൺ ആയിരിക്കുമ്പോൾ അഡ്മിൻ സൈറ്റ് തുറക്കുന്ന ദിവസം ഒരിക്കൽ ബാക്കപ്പ് ഫയൽ സ്വയം ഡൗൺലോഡ് ആകും.</li><li>ഒരു <b>ഡിസൈൻ</b> തിരഞ്ഞെടുക്കാം. സ്ഥാപനത്തിന്റെ പേര്, UPI ID, കാലാവധിക്ക് എത്ര ദിവസം മുമ്പ് മുന്നറിയിപ്പ് വേണം, രസീതിലെ സന്ദേശം, പാസ്‌വേഡ് എന്നിവയും ഇവിടെ മാറ്റാം.</li></ul></details>
+<details><summary>എന്തെങ്കിലും പ്രശ്നം വന്നാൽ</summary><ul><li>പേജ് റിഫ്രഷ് ചെയ്യുക. ഫയലുകൾ പൊരുത്തപ്പെടുന്നില്ല എന്ന് കാണിച്ചാൽ എല്ലാ വെബ്‌സൈറ്റ് ഫയലുകളും വീണ്ടും അപ്‌ലോഡ് ചെയ്ത് റിഫ്രഷ് ചെയ്യുക.</li><li>റിപ്പോർട്ടും എക്സ്പോർട്ടും ടാബിൽ നിന്ന് പുതിയ ബാക്കപ്പ് എപ്പോഴും സൂക്ഷിക്കുക.</li></ul></details>
+</div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="hlang">മലയാളം</button><button class="p" id="hcx">Close</button></div></dialog>
+<dialog id="kdlg"><div style="font-weight:600;font-size:16px">Packages</div><div id="pkl"></div><div class="g"><div><label>Package name</label><input id="pk_n"></div><div><label>Price per month</label><input id="pk_p" type="number" inputmode="decimal" min="0"></div></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="kcx">Close</button><button class="p" id="pkok">Add package</button></div></dialog>
+<dialog id="rdlg"><div style="font-weight:600;font-size:16px">Monthly report</div><label>Month</label><input id="r_m" type="month"><div id="rb" style="margin-top:10px"></div><div class="a" style="justify-content:flex-end"><button id="rcx">Close</button></div></dialog>
+<dialog id="cdlg"><div id="ct" style="font-weight:600;font-size:16px">Complaints</div><div id="cl"></div><label>New complaint</label><input id="c_t" placeholder="e.g. No signal since morning"><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="ccx">Close</button><button class="p" id="cok">Add</button></div></dialog>
+<dialog id="sdlg"><div style="font-weight:600;font-size:16px">Staff logins</div><p class="m">Staff can view customers, mark payments, print receipts, renew and log complaints. They cannot add, edit or delete customers, import, export or see reports.</p><div id="stl"></div><div class="g"><div><label>Staff username</label><input id="st_u"></div><div><label>Password</label><input id="st_p" type="password"></div></div><div id="st_e" style="color:var(--er);font-size:13px"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="scx">Close</button><button class="p" id="stok">Add staff</button></div></dialog>
+<dialog id="vdlg"><div id="rc"></div><div class="a" style="justify-content:flex-end;margin-top:12px"><button id="vcx">Close</button><button id="vs">Save</button><button class="p" id="vp">Print</button></div></dialog>
+<dialog id="pdlg">
+  <div style="font-weight:600;font-size:16px">Add provider</div>
+  <label>Provider name</label><input id="p_name">
+  <div class="a" style="justify-content:flex-end;margin-top:14px"><button id="pcx">Cancel</button><button class="p" id="psv">Add</button></div>
+</dialog>
+
+<dialog id="idlg">
+  <div style="font-weight:600;font-size:16px">Import customers</div>
+  <p class="m">Choose your Excel file (.xlsx), or paste rows copied from Excel or Google Sheets. If your first row has headings like Name, Phone and Amount, the columns can be in any order; otherwise use this order: Name, Phone, Box no., Address, Amount, Due day, Notes, Provider, Start date, Expiry date (day/month/year), Area, Package, Paid months (like 2026-10;2026-11), MAC ID. A blank Expiry is set to 1 year after Start. Only Name is required; a blank Provider uses the provider tab you have open.</p>
+  <button id="itpl" type="button" style="margin-bottom:8px">Download Excel template</button>
+  <input type="file" id="ifile" accept=".xlsx,.xls,.csv,.txt">
+  <label>Provider for customers that have none in the sheet</label><select id="i_prov"></select>
+  <label>Or paste here</label>
+  <textarea id="itxt" rows="8" style="width:100%;font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:9px 10px"></textarea>
+  <div id="ires" class="m" style="margin-top:6px"></div>
+  <div class="a" style="justify-content:flex-end;margin-top:12px"><button id="icx">Close</button><button class="p" id="iok">Import</button></div>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+<script>window.FV_HTML="2026-12-04-a";setTimeout(function(){if(window.__fvOk)return;var g=document.getElementById("gt"),m=document.getElementById("gm");if(g)g.textContent="The site could not start";if(m)m.textContent=window.__fvErr?("Error: "+window.__fvErr+". Upload all the files again from the same download, then refresh."):(window.FV_JS?"The site is still starting. Check your internet connection and refresh.":"script.js did not load or is an old copy. Upload script.js next to index.html, then refresh.");var l=document.getElementById("gate");if(l)l.style.display="flex"},7000)</script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js?v=2026-12-04-a"></script>
+<script src="firebase-init.js?v=2026-12-04-a"></script>
+<script src="script.js?v=2026-12-04-f"></script>
+<script src="assistant.js?v=2026-12-04-a"></script>
+</body>
+</html>
